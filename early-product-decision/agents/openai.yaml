@@ -1,0 +1,4 @@
+interface:
+  display_name: "前期决策 skill"
+  short_description: "Turn product ideas into evidence-backed decisions"
+  default_prompt: "Use $early-product-decision to decide whether I should validate, build, stop, or pivot this product idea."
