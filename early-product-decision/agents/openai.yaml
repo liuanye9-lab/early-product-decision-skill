@@ -1,4 +1,4 @@
 interface:
   display_name: "前期决策 skill"
-  short_description: "Train product judgment with falsifiable next actions"
-  default_prompt: "Use $early-product-decision to train my product thinking on this idea and identify the next falsifiable action."
+  short_description: "Make lean, falsifiable product decisions and learn from outcomes"
+  default_prompt: "Use $early-product-decision to assess this idea with the lightest sufficient depth, identify the riskiest assumption, and design the next falsifiable action."
